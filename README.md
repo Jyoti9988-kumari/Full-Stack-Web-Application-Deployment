@@ -1,4 +1,4 @@
-# 🚀 DISCOVER DOLLAR ASSIGNMENT – MEAN STACK
+# 🚀 Full Stack Web Application Deployment
 ### Docker, GitHub Actions, AWS EC2
 
 This project is a complete **MEAN stack application**. The whole system is fully containerized using Docker, and the deployment is automated using GitHub Actions. The application is hosted on an **AWS EC2 Ubuntu instance**.
@@ -116,7 +116,7 @@ Step 1 — Launch an EC2 Ubuntu instance Install Docker and Docker Compose using
 Step 2 — Fork or clone this repository locally
 
 
-git clone [https://github.com/YOUR_USERNAME/DISCOVER-DOLLAR-ASSIGNMENT.git](https://github.com/YOUR_USERNAME/DISCOVER-DOLLAR-ASSIGNMENT.git)
+git clone [https://github.com/Jyoti9988-kumari/Full-Stack-Web-Application-Deployment](hhttps://github.com/Jyoti9988-kumari/Full-Stack-Web-Application-Deployment.git)
 
 Step 3 — Create a GitHub repository and push the project Make sure to update your DockerHub username in docker-compose.yml.
 
@@ -140,7 +140,7 @@ Everything happens automatically without manual steps.
 
 6. Folder Structure
 ```
-DISCOVER-DOLLAR-ASSIGNMENT/
+Full Stack Web Application Deployment/
 │
 ├── backend/
 │   ├── app/
@@ -176,4 +176,3 @@ This project demonstrates:
 
 ✅ Auto Git pull and auto Docker image pull on EC2
 
-✅ Clean routing for Angular applications
